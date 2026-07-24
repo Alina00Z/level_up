@@ -1,0 +1,57 @@
+@import '../assets/main.css';
+
+.page-shell {
+  min-height: calc(100vh - 72px);
+  background: linear-gradient(180deg, #f6f8fb 0%, #eef4f1 42%, #f9faf8 100%);
+  color: #1d2733;
+  padding: 32px;
+}
+
+.page-container {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+}
+
+.info-panel {
+  border: 1px solid #dce6e2;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.88);
+  box-shadow: 0 12px 28px rgba(28, 56, 52, 0.08);
+  padding: 20px;
+}
+
+.muted {
+  color: #607080;
+}
+
+.error-message {
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #ffe7e4;
+  color: #a33a2f;
+  font-weight: 750;
+}
+
+.primary-button,
+.secondary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 42px;
+  padding: 0 14px;
+  border-radius: 8px;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.primary-button {
+  border: 0;
+  background: #245c55;
+  color: #ffffff;
+}
+
+.secondary-button {
+  border: 1px solid #d6e2dd;
+  background: #ffffff;
+  color: #245c55;
+}

@@ -1,0 +1,38 @@
+# ===== Общие  =====
+
+# Временные файлы ОС
+.DS_Store
+Thumbs.db
+
+# Настройки IDE и редакторов
+.idea/
+.vscode/
+*.swp
+*.swo
+
+
+
+# ===== Backend =====
+## Сборочные артефакты
+bin/
+obj/
+packages/
+.vs/
+
+# Билд
+build/
+
+# Секретные файлы конфигурации
+**/appsettings.Development.json
+
+
+
+# ===== Frontend =====
+
+frontend/node_modules/
+frontend/dist/
+
+# Логи
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
