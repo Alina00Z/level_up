@@ -1,6 +1,11 @@
 # Level Up
 
-Информационная система для обучения
+![.NET](https://img.shields.io/badge/.NET-10-purple)
+![Vue](https://img.shields.io/badge/Vue-3-green)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-blue)
+![SignalR](https://img.shields.io/badge/SignalR-real--time-orange)
+
+Full-stack образовательная платформа с системой прогресса
 
 Проект направлен на создание единой платформы для учеников и преподавателей,
 объединяющей управление курсами, учебным прогрессом и игровыми механиками.
