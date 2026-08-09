@@ -32,7 +32,7 @@ onMounted(loadCourses)
     <section class="public-hero">
       <div class="public-hero-content">
         <span class="hero-kicker">Level Up</span>
-        <h1>Геймификация очного обучения</h1>
+        <h1>Система для очного обучения</h1>
         <p>
           Система помогает ученикам видеть прогресс, уровни, достижения и группы,
           а преподавателям вести курсы, занятия и посещаемость.
